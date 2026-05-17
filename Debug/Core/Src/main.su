@@ -1,0 +1,12 @@
+../Core/Src/main.c:86:22:user_i2c_read	48	static
+../Core/Src/main.c:95:22:user_i2c_write	48	static
+../Core/Src/main.c:104:6:user_delay_us	16	static
+../Core/Src/main.c:113:5:main	40	static
+../Core/Src/main.c:303:6:SystemClock_Config	88	static
+../Core/Src/main.c:350:13:MX_CAN1_Init	8	static
+../Core/Src/main.c:387:13:MX_I2C2_Init	8	static
+../Core/Src/main.c:421:13:MX_SPI1_Init	8	static
+../Core/Src/main.c:459:13:MX_TIM1_Init	80	static
+../Core/Src/main.c:528:13:MX_TIM4_Init	56	static
+../Core/Src/main.c:577:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:648:6:Error_Handler	4	static,ignoring_inline_asm
